@@ -21,10 +21,10 @@ const departments: Department[] = [
 const facilities: Facility[] = [
   { name: "Central Library", icon: Library, description: "Books, journals, digital resources and reading spaces.", timing: "Mon–Sat • 8:30 AM–7:00 PM" },
   { name: "Administrative Office", icon: Building2, description: "Certificates, student records, fees and general administration.", timing: "Mon–Fri • 9:00 AM–4:30 PM" },
-  { name: "Examination Cell", icon: GraduationCap, description: "Exam registration, hall tickets, results and academic records.", timing: "Academic Block • Ground Floor" },
+  { name: "Examination Cell", icon: Blue Building, description: "Exam registration, hall tickets, results and academic records.", timing: "Academic Block • Ground Floor" },
   { name: "Placement Cell", icon: Users, description: "Training, placement drives, company coordination and career support.", timing: "Placement Block • 1st Floor" },
   { name: "Student Support", icon: ShieldCheck, description: "Guidance for student services, welfare and campus assistance.", timing: "Student Affairs • Ground Floor" },
-  { name: "Auditorium", icon: CalendarDays, description: "Venue for seminars, events, workshops and college functions.", timing: "Main Campus • Near Block A" }
+  { name: "Auditorium", icon: Blue building, description: "Venue for seminars, events, workshops and college functions.", timing: "Main Campus • Near Block A" }
 ];
 
 const contacts: Contact[] = [
@@ -39,14 +39,14 @@ const contacts: Contact[] = [
 ];
 
 const procedures: Procedure[] = [
-  { name: "Bonafide Certificate", steps: ["Get the bonafide application form.", "Fill in student and purpose details.", "Obtain department approval.", "Submit the form to the administrative office.", "Collect the certificate after processing."] },
+  { name: "Bonafide Certificate", steps: ["Submit the duplicate ID request to Class counsellor", "Obtain department approval.", "Submit the form to the administrative office.", "Collect the certificate after processing."] },
   { name: "Duplicate ID Card", steps: ["Report the lost ID card to the office.", "Submit the duplicate ID request.", "Pay the applicable replacement fee.", "Provide a recent photograph if required.", "Collect the new ID card."] },
-  { name: "On-Duty (OD) Request", steps: ["Download or collect the OD form.", "Enter event/program details and dates.", "Get faculty/department approval.", "Submit the approved form before the event.", "Keep the approved copy for records."] },
+  { name: "On-Duty (OD) Request", steps: ["Write a request letter for OD", "Get faculty/HOD approval.", "Keep the approved copy for records.","Submit the certificate for the respective event to OD incharge "] },
   { name: "Exam Registration", steps: ["Check the examination notification.", "Verify eligible subjects and fee details.", "Complete registration within the deadline.", "Save the acknowledgement.", "Contact the examination cell for corrections."] }
 ];
 
 const faqs: FAQ[] = [
-  { question: "Where can I get my bonafide certificate?", answer: "Start with the Administrative Office. Follow the Bonafide Certificate procedure listed on this portal." },
+  { question: "Where can I get my bonafide certificate?", answer: "Start with the Class Counsellor. Follow the Bonafide Certificate procedure listed on this portal." },
   { question: "How do I contact the examination cell?", answer: "Use the Examination Cell contact shown in the Important Contacts section." },
   { question: "Where is the central library?", answer: "The library is located in the main academic campus. Exact floor and timings can be updated by the college." },
   { question: "How can I find my department?", answer: "Open Departments to see the department location, head and office email." },
